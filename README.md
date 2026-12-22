@@ -1,6 +1,6 @@
 <div align="center" markdown="1">
   <br>
-  <sup>Special thanks to:</sup>
+  <sup>Special thanks to: dasdsadsadsa</sup>
   <br>
   <br>
 
